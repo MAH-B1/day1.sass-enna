@@ -1,5 +1,3 @@
-
-
 number=12
 print(type (number))
 number="12"
