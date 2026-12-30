@@ -8,9 +8,9 @@ if reat >=12 and reat <14:
     print("pretty good")
 if reat>=10 and reat<12:
     print("fair")
-if reat<10:
+elif reat<10 and reat >0:
     print("not premitted")
-elif 0< reat >20:
+else:
     print("invalid grade")
 
 
